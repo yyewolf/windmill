@@ -10,6 +10,7 @@
 	import KeycloakSetting from './KeycloakSetting.svelte'
 	import CustomSso from './CustomSso.svelte'
 	import AuthentikSetting from '$lib/components/AuthentikSetting.svelte'
+	import InfomaniakSetting from '$lib/components/InfomaniakSetting.svelte'
 	import AutheliaSetting from '$lib/components/AutheliaSetting.svelte'
 	import PocketIdSetting from '$lib/components/PocketIdSetting.svelte'
 	import KanidmSetting from '$lib/components/KanidmSetting.svelte'
@@ -156,7 +157,8 @@
 		'kanidm',
 		'zitadel',
 		'nextcloud',
-		'pocketid'
+		'pocketid',
+		'infomaniak'
 	]
 	const ssoOnlyKeys = ssoTileKeys.filter((k) => !windmillBuiltins.includes(k))
 	function hasConnectUrls(entry: any): boolean {
@@ -493,6 +495,7 @@
 				<KanidmSetting bind:value={oauths['kanidm']} />
 				<ZitadelSetting bind:value={oauths['zitadel']} />
 				<NextcloudSetting bind:value={oauths['nextcloud']} {baseUrl} />
+				<InfomaniakSetting bind:value={oauths['infomaniak']} />
 				{#each Object.keys(oauths) as k}
 					{#if !ssoTileKeys.includes(k) && oauths[k] && 'login_config' in oauths[k]}
 						{#if oauths[k]}
