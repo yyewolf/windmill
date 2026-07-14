@@ -16916,6 +16916,7 @@ dependencies = [
 name = "windmill-git-sync"
 version = "1.924.2"
 dependencies = [
+ "globset",
  "regex",
  "serde",
  "serde_json",
