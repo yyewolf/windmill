@@ -180,6 +180,7 @@ fn build_client(
             signing_secret: None,
             pkce: None,
             share_client_credentials: None,
+            logout_url: None,
         },
         true,
         &base_url,
