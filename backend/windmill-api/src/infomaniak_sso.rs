@@ -176,6 +176,7 @@ fn build_client(
             connect_config: None,
             login_config: None,
             tenant: None,
+            allowed_tenants: None,
             grant_types: vec!["authorization_code".to_string()],
             signing_secret: None,
             pkce: None,
